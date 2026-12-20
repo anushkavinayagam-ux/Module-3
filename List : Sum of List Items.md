@@ -11,7 +11,15 @@ To write a Python program that calculates the **sum of all elements** in a list.
 ## 🧾 Program
 
 Add code here
+```
+numbers = [10, 20, 30, 40, 50]
 
+total = sum(numbers)
+
+print("Sum of all elements:", total)
+```
 ## Output
+<img width="1242" height="238" alt="image" src="https://github.com/user-attachments/assets/0dc0754a-8fc2-4a17-bd4d-444a02921190" />
 
 ## Result
+Thus, the Python program to calculate the sum of all elements in a list using the built-in sum() function was successfully executed, and the output was verified.
